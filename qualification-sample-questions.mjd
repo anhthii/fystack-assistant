@@ -1,0 +1,294 @@
+# How to Qualify Leads *Before* Spending Time (Without RFQs)
+
+Instead of RFQs or demos, use **friction questions**.  
+The goal is to surface *intent*, *ownership*, and *budget* early.
+
+When someone asks for help, reply using **one gate at a time**.
+
+---
+
+## Gate 1: Usage Signal
+
+> **Question:**  
+> “Which network are you running on and what transaction volume are you targeting?”
+
+**Why it works**
+- Real users know this immediately
+- Explorers usually don’t
+
+**Rule**
+- No answer = not serious
+- Vague answer = docs only
+
+---
+
+## Gate 2: Ownership Signal
+
+> **Question:**  
+> “Are you evaluating this for a production deployment or just testing?”
+
+**Interpretation**
+- **Testing** → docs, examples, async replies only  
+- **Production** → continue the conversation
+
+This separates curiosity from responsibility.
+
+---
+
+## Gate 3: Commercial Signal (Soft but Early)
+
+> **Question:**  
+> “Is there already a budget allocated for custody / wallet infrastructure?”
+
+**Why this matters**
+- Budget = intent
+- No budget = research phase
+
+You are **not being rude**.  
+You are saving weeks of your life.
+
+---
+
+# How to Stop Self-Host Support Abuse (Important)
+
+Self-hosting is the **biggest time sink** for infra products.
+
+You must state boundaries explicitly.
+
+### Pick ONE policy (be consistent)
+
+- Self-host support is **paid**
+- OR self-host support is **Enterprise-only**
+- OR support is limited to **reference deployment (no debugging)**
+
+---
+
+## If Someone Asks:
+> “Can you help us deploy?”
+
+### Your Answer:
+> “We provide deployment guides and reference configs.  
+> Hands-on deployment or debugging support is available under a paid support plan.”
+
+**Full stop. No apology. No extra explanation.**
+
+---
+
+# Reframing Silence After Demos (This Is Key)
+
+Silence after:
+- RFQ
+- Demo
+- Support
+
+Usually means:
+- They were benchmarking
+- They had no budget authority
+- They used you for knowledge
+
+**Not your fault.**  
+But **your system allowed it**.
+
+---
+
+# Mental Model to Keep You Sane
+
+- Free help ≠ higher close rate
+- Boundaries ≠ lost deals
+- Time ≠ infinite
+
+> If they disappear when money or commitment comes up,  
+> they were never a real deal.
+
+---
+
+# One Rule to Adopt Immediately
+
+> **Support effort must increase only *after* commitment.**
+
+Anything else is unpaid consulting.
+
+
+# Lead Qualification Questions (Infra / Custody / MPC)
+
+## 1. Technical Reality Signals (Are they real or just browsing?)
+
+### Q1. Deployment Context
+“Where do you plan to run this (cloud, on-prem, enclave, bare metal)?”
+
+- Clear answer → real evaluation
+- “Not sure yet” → early research
+
+---
+
+### Q2. Chain / Asset Scope
+“Which chains and assets do you need at launch?”
+
+- Concrete list → scoped project
+- “All chains” → 🚩 exploratory
+
+---
+
+### Q3. Scale Signal
+“What peak TPS or signing concurrency are you designing for?”
+
+- Numbers → engineer with a real problem
+- Hand-wavy → docs only
+
+---
+
+## 2. Ownership & Authority Signals (Can they actually buy?)
+
+### Q4. Decision Role
+“Are you the person who would own this integration in production?”
+
+- “Yes” → continue
+- “I’ll recommend internally” → influencer only
+
+---
+
+### Q5. Stakeholder Signal
+“Who else needs to be involved for this to go live (security, legal, ops)?”
+
+- Names / roles → real process
+- “Not sure yet” → premature
+
+---
+
+## 3. Urgency Signals (Is there a deadline?)
+
+### Q6. Timeline
+“When do you need this live in production?”
+
+- Specific date → high intent
+- “No fixed timeline” → low priority
+
+---
+
+### Q7. Trigger Event
+“What’s driving this evaluation right now?”
+
+Good answers:
+- Upcoming launch
+- Compliance requirement
+- Vendor failure
+- Security incident
+
+Bad answers:
+- “Just exploring”
+- “Future consideration”
+
+---
+
+## 4. Commercial Signals (Without Being Aggressive)
+
+### Q8. Budget Ownership
+“Is there an approved budget range for this, or is that still being defined?”
+
+- Approved / defining → ok
+- No budget at all → research phase
+
+---
+
+### Q9. Buy vs Build
+“Are you comparing vendors, or also considering building this in-house?”
+
+- Vendor comparison → sales motion
+- Build-in-house → long cycle, high risk
+
+---
+
+### Q10. Procurement Reality
+“Will this go through procurement, or is this a team-level decision?”
+
+- Procurement → enterprise motion
+- Team-level → faster close
+
+---
+
+## 5. Support Load Signals (Will they drain you?)
+
+### Q11. Self-Host Expectations
+“Are you expecting hands-on deployment support, or is documentation sufficient?”
+
+- Docs sufficient → scalable
+- Hands-on required → paid only
+
+---
+
+### Q12. Support Ownership
+“Who on your side will operate and maintain the system day-to-day?”
+
+- Named owner → healthy
+- “We expect vendor help” → 🚩 time sink
+
+---
+
+## 6. Risk & Compliance Signals (Enterprise gold)
+
+### Q13. Security Requirements
+“Do you have specific security or compliance requirements we should align on early?”
+
+- SOC2, ISO, audits → enterprise
+- None → startup / early
+
+---
+
+### Q14. SLA Expectations
+“What uptime or response time expectations do you have?”
+
+- Mentions SLA → buyer
+- No idea → explorer
+
+---
+
+## 7. Exit / Kill Signals (Know when to stop)
+
+### Q15. Success Criteria
+“What would make this evaluation a success for you?”
+
+- Clear criteria → proceed
+- Vague → stop investing time
+
+---
+
+### Q16. Evaluation Scope
+“Are you planning to make a decision after this evaluation, or is this informational?”
+
+- Decision planned → good
+- Informational → cap effort
+
+---
+
+# How to Use These (Very Important)
+
+### ❌ Do NOT:
+- Fire these like an interview
+- Ask more than 2 at once
+- Ask everything up front
+
+### ✅ DO:
+- Ask one question
+- Read the signal
+- Decide whether to:
+  - Continue
+  - Downgrade to docs
+  - Introduce paid support
+  - Pause
+
+---
+
+# Simple Internal Rule
+
+> If they cannot answer **who**, **when**, or **how much**,  
+> you should not answer **how**.
+
+---
+
+If you want next, I can:
+- Build a **qualification decision tree**
+- Write **polite reply templates** using these questions
+- Help you define a **“stop condition” checklist**
+- Turn this into a **Notion / CRM playbook**
+
+Just tell me.
